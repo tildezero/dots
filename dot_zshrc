@@ -1,0 +1,5 @@
+eval "$(starship init zsh)"
+utcs() {
+	ssh $1.cs.utexas.edu
+}
+alias cm="chezmoi"
